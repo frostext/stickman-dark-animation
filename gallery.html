@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@shade.dailyy — Glow Reels</title>
+<style>
+*{box-sizing:border-box}body{background:#0a0b0e;color:#faf9f2;margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1400px;margin:auto;padding:0 5vw 60px}a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}header,footer,.row,.actions,.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}header,footer{padding:22px 0;border-bottom:1px solid #303136}.brand{font-weight:750;letter-spacing:-.55px;font-size:20px;text-decoration:none}header .brand:before{content:"";display:inline-block;width:12px;height:12px;margin-right:11px;background:#ffd468;box-shadow:0 0 22px #ffd468aa;border-radius:50%}header a:last-child,footer a{font-size:14px;color:#cecfd2}.lead{display:grid;grid-template-columns:2fr 3fr;gap:5vw;align-items:center;margin:54px 0}.lead img{width:100%;border-radius:15px;display:block}.kicker,.meta,small{color:#f5c658;letter-spacing:.14em;font-size:11px;font-weight:700;text-transform:uppercase}.lead h1{font-size:clamp(46px,6vw,86px);line-height:.98;letter-spacing:-.062em;margin:15px 0 20px}.lead p,p{color:#b6b7bf;margin:8px 0 14px}.lead p{max-width:37ch}.bar{border-block:1px solid #303136;padding:16px 0;justify-content:flex-start;gap:9px}button,input,select{color:#e6e5e2;background:#16181c;font:inherit;border:1px solid #33363d;border-radius:9px;padding:10px 15px;max-width:100%}button,select{cursor:pointer}button:hover,a:hover{color:#ffda80}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ffda80;outline-offset:3px}.bar select,.bar input{font-size:14px}input{flex:1;min-width:135px}#howmany{font-size:14px;color:#d7d7db;margin-left:auto}.group{margin:48px 0}h2{font-size:clamp(26px,3.1vw,39px);letter-spacing:-.04em;line-height:1.1;margin:0 0 8px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(195px,1fr));gap:28px 16px;margin:24px 0}.tile{background:none;text-align:left;padding:0;border:0;display:block;width:100%;line-height:1.22;align-self:start}.pic{display:block;border-radius:13px;overflow:hidden;background:#101114;aspect-ratio:9/16;position:relative;outline:1px solid #ffffff13}.pic img{width:100%;height:100%;display:block;transition:transform .32s}.tile:hover img{transform:scale(1.03)}.play,.runtime{background:#09090edb;color:white;border:1px solid #ffffff35;position:absolute;bottom:10px;display:grid;place-items:center}.play{height:33px;width:33px;border-radius:50%;left:11px;font-size:12px;padding-left:2px}.tile:hover .play{background:#ffda80;color:#121214}.runtime{right:10px;bottom:12px;border-radius:6px;padding:4px 7px;font-size:12px;font-variant-numeric:tabular-nums}.name{display:block;font-size:18px;font-weight:680;letter-spacing:-.45px;margin:12px 0 7px}.meta{color:#acadb3;letter-spacing:.045em;font-size:11px}dialog{background:#14161b;color:#faf9f2;border:1px solid #393a3c;border-radius:16px;padding:0;width:min(835px,94vw);max-height:95dvh}dialog::backdrop{background:#050507e8}.detail{display:grid;grid-template-columns:min(41vw,46vh) auto}.info{padding:36px 27px;align-self:center}.info h2{margin-top:14px}.info p{font-size:17px;line-height:1.5}.info blockquote{margin:25px 0 35px;border-left:2px solid #ffda80;padding-left:16px;color:#ffda80;font-weight:650;font-size:20px}video{width:100%;display:block;background:#050607;max-height:88dvh;aspect-ratio:9/16}.actions{font-size:14px;gap:15px;justify-content:flex-start}.close{position:absolute;right:8px;top:8px;border-radius:60px;background:#0b0b0ee6;padding:4px 12px;font-size:21px}.row{margin-top:28px}small{color:#bbb}.muted{color:#b6b7bf;font-size:14px}footer{border-top:1px solid #303136;border-bottom:0}
+@media(max-width:800px){.lead{grid-template-columns:1fr;margin:32px 0}.lead p{max-width:100%}.grid{grid-template-columns:repeat(3,1fr)}.group{margin:34px 0}.bar{display:grid;grid-template-columns:1fr 1fr}.bar input,.bar select:nth-child(2){grid-column:1/-1}#howmany{margin:0}}
+@media(max-width:620px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 13px}.name{font-size:16px}.meta{font-size:10px}.detail{display:block}.info{padding:20px}.info blockquote{margin:12px 0 19px}.info p{font-size:15px}video{max-height:51dvh}.brand{font-size:18px}.lead h1{font-size:57px}.lead p{font-size:15px}header a:last-child{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.tile:hover img{transform:none}}
+</style></head>
+<body><main>
+<header><a class="brand" href="https://www.instagram.com/shade.dailyy/">@shade.dailyy</a><a href="guide.html">Production guide ↗</a></header>
+<section class="lead"><div><div class="kicker">The animation archive</div><h1>Glow Reels</h1><p>Watch a story, pause on a turning point, then see how the characters, camera and sound worked together.</p></div>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/collection-1.jpg"><img src="docs/showcase.gif" alt="A diamond, a band, a drifting balloon and a rocket in motion."></picture></section>
+<div class="bar"><input id="q" type="search" aria-label="Search films" placeholder="Find a film or theme"><select id="group" aria-label="Category"><option value="">All categories</option></select><select id="kind" aria-label="Project availability"><option value="">All videos</option><option value="edit">Editable projects</option><option value="watch">Reference only</option><option value="quiet">Silent</option></select><span id="howmany" aria-live="polite"></span></div>
+<div id="grid"></div>
+<noscript>Use the film links in README.md to watch without JavaScript.</noscript>
+<footer><span class="muted">Glow Reels · 9:16 animation</span><a href="https://www.instagram.com/shade.dailyy/">@shade.dailyy ↗</a></footer>
+</main>
+<dialog id="screen" aria-labelledby="now"><div class="detail"><video id="film" controls playsinline preload="metadata"></video><div class="info"><div class="kicker" id="attrs"></div><h2 id="now"></h2><p id="story"></p><blockquote id="quote"></blockquote><div class="actions" id="links"></div><div class="row"><button id="prev">← Previous</button><button id="next">Next →</button></div></div></div><button class="close" aria-label="Close player">×</button></dialog>
+<script>
+const catalog=[
+  {
+    "category": "Work and creative freedom",
+    "about": "Watch what happens when the person who was judged gets to make the next decision.",
+    "films": [
+      {
+        "id": "00",
+        "title": "Room for One More",
+        "story": "Five job seekers fold rejection papers into a way out.",
+        "refrain": "We’re hiring",
+        "video": "assets/masters/Room-for-One-More.mp4",
+        "poster": "docs/frames/00.jpg",
+        "posterFrame": 1811,
+        "fps": 60,
+        "seconds": 40.0,
+        "frames": 2400,
+        "sound": true,
+        "project": "assets/scenes/00"
+      },
+      {
+        "id": "05",
+        "title": "The First Slice",
+        "story": "A novice opens a pizza cart. A familiar face applies for work.",
+        "refrain": "Start Monday.",
+        "video": "assets/masters/05-The-First-Slice.mp4",
+        "poster": "docs/frames/05.jpg",
+        "posterFrame": 2087,
+        "fps": 60,
+        "seconds": 37.0,
+        "frames": 2220,
+        "sound": true,
+        "project": "assets/scenes/05"
+      },
+      {
+        "id": "06",
+        "title": "One More Audition",
+        "story": "Three failed solos become a band when a fourth performer counts them in.",
+        "refrain": "Together.",
+        "video": "assets/masters/06-One-More-Audition.mp4",
+        "poster": "docs/frames/06.jpg",
+        "posterFrame": 1152,
+        "fps": 60,
+        "seconds": 31.0,
+        "frames": 1860,
+        "sound": true,
+        "project": "assets/scenes/06"
+      },
+      {
+        "id": "03",
+        "title": "Cut the Strings",
+        "story": "Four puppets take the strings that controlled them and invent a game.",
+        "refrain": "Your move.",
+        "video": "assets/masters/03-Cut-the-Strings.mp4",
+        "poster": "docs/frames/03.jpg",
+        "posterFrame": 903,
+        "fps": 60,
+        "seconds": 30.0,
+        "frames": 1800,
+        "sound": true,
+        "project": "assets/scenes/03"
+      }
+    ]
+  },
+  {
+    "category": "Teamwork and rescue",
+    "about": "Follow the handoff. At least one person has to change course for the group to succeed.",
+    "films": [
+      {
+        "id": "01",
+        "title": "Bring the Finish Line",
+        "story": "One runner falls. Three rivals lift something nobody expected to move.",
+        "refrain": "We finish together.",
+        "video": "assets/masters/01-Bring-the-Finish-Line.mp4",
+        "poster": "docs/frames/01.jpg",
+        "posterFrame": 1546,
+        "fps": 60,
+        "seconds": 31.0,
+        "frames": 1860,
+        "sound": true,
+        "project": "assets/scenes/01"
+      },
+      {
+        "id": "02",
+        "title": "Light Travels",
+        "story": "A rooftop blackout spreads across the city. So does a single spark.",
+        "refrain": "Light travels.",
+        "video": "assets/masters/02-Light-Travels.mp4",
+        "poster": "docs/frames/02.jpg",
+        "posterFrame": 1614,
+        "fps": 60,
+        "seconds": 30.0,
+        "frames": 1800,
+        "sound": true,
+        "project": "assets/scenes/02"
+      },
+      {
+        "id": "08",
+        "title": "Night Shift",
+        "story": "A boat approaches the rocks while three cyclists power a broken lighthouse.",
+        "refrain": "Someone needs your light.",
+        "video": "assets/masters/08-Night-Shift.mp4",
+        "poster": "docs/frames/08.jpg",
+        "posterFrame": 1712,
+        "fps": 60,
+        "seconds": 34.0,
+        "frames": 2040,
+        "sound": true,
+        "project": "assets/scenes/08"
+      },
+      {
+        "id": "07",
+        "title": "Let Go",
+        "story": "Four balloonists weigh their baggage against a wall of peaks.",
+        "refrain": "Let go. Rise together.",
+        "video": "assets/masters/07-Let-Go.mp4",
+        "poster": "docs/frames/07.jpg",
+        "posterFrame": 360,
+        "fps": 60,
+        "seconds": 33.0,
+        "frames": 1980,
+        "sound": true,
+        "project": "assets/scenes/07"
+      }
+    ]
+  },
+  {
+    "category": "Failure and second chances",
+    "about": "Keep an eye on the trace each attempt leaves behind.",
+    "films": [
+      {
+        "id": "04",
+        "title": "Every Hit Counted",
+        "story": "The smallest miner steps up to a rock covered in everyone else’s cracks.",
+        "refrain": "Every hit counted.",
+        "video": "assets/masters/04-Every-Hit-Counted.mp4",
+        "poster": "docs/frames/04.jpg",
+        "posterFrame": 1415,
+        "fps": 60,
+        "seconds": 32.0,
+        "frames": 1920,
+        "sound": true,
+        "project": "assets/scenes/04"
+      },
+      {
+        "id": "09",
+        "title": "The Cracked Pot",
+        "story": "A carrier finishes empty-handed. The camera goes back to find the missing water.",
+        "refrain": "Look what you grew.",
+        "video": "assets/masters/09-The-Cracked-Pot.mp4",
+        "poster": "docs/frames/09.jpg",
+        "posterFrame": 1702,
+        "fps": 60,
+        "seconds": 33.0,
+        "frames": 1980,
+        "sound": true,
+        "project": "assets/scenes/09"
+      },
+      {
+        "id": "10",
+        "title": "Test Flight 04",
+        "story": "Four engineers find a use for three crashed rockets.",
+        "refrain": "Built from every failure.",
+        "video": "assets/masters/10-Test-Flight-04.mp4",
+        "poster": "docs/frames/10.jpg",
+        "posterFrame": 1486,
+        "fps": 60,
+        "seconds": 40.0,
+        "frames": 2400,
+        "sound": true,
+        "project": "assets/scenes/10"
+      },
+      {
+        "id": "A10",
+        "title": "Stepping Stones",
+        "story": "A crowd throws insults into a pit. Each one becomes a foothold.",
+        "refrain": "Another insult, another step",
+        "video": "assets/archive/Stepping-Stones.mp4",
+        "poster": "docs/frames/A10.jpg",
+        "posterFrame": 855,
+        "fps": 60,
+        "seconds": 19.5,
+        "frames": 1170,
+        "sound": true,
+        "project": null
+      }
+    ]
+  },
+  {
+    "category": "Split-screen choices",
+    "about": "Two simultaneous paths let the viewer compare decisions. The two mining cuts change the build-up to the same reveal.",
+    "films": [
+      {
+        "id": "A00",
+        "title": "Motivation and Discipline",
+        "story": "Two climbers take different routes to the same flag.",
+        "refrain": "Together.",
+        "video": "assets/archive/01-Motivation-and-Discipline.mp4",
+        "poster": "docs/frames/A00.jpg",
+        "posterFrame": 250,
+        "fps": 60,
+        "seconds": 18.0,
+        "frames": 1080,
+        "sound": true,
+        "project": null
+      },
+      {
+        "id": "A02",
+        "title": "Cash Out",
+        "story": "One miner keeps betting. The other carries a gem out of the mine.",
+        "refrain": "Thanks for the tip.",
+        "video": "assets/archive/02-Cash-Out.mp4",
+        "poster": "docs/frames/A02.jpg",
+        "posterFrame": 495,
+        "fps": 60,
+        "seconds": 18.0,
+        "frames": 1080,
+        "sound": true,
+        "project": null
+      },
+      {
+        "id": "A05",
+        "title": "The Comeback",
+        "story": "One runner clears the fire. The other gets another attempt.",
+        "refrain": "Try again.",
+        "video": "assets/archive/03-The-Comeback.mp4",
+        "poster": "docs/frames/A05.jpg",
+        "posterFrame": 245,
+        "fps": 60,
+        "seconds": 18.0,
+        "frames": 1080,
+        "sound": true,
+        "project": null
+      },
+      {
+        "id": "A09",
+        "title": "One More Swing",
+        "story": "One miner quits at 99. The second raises the pickaxe once more.",
+        "refrain": "One more.",
+        "video": "assets/archive/One-More-Swing.mp4",
+        "poster": "docs/frames/A09.jpg",
+        "posterFrame": 500,
+        "fps": 60,
+        "seconds": 14.0,
+        "frames": 840,
+        "sound": true,
+        "project": null
+      },
+      {
+        "id": "A08",
+        "title": "One More Swing · Extended",
+        "story": "The extra three seconds start the count earlier and stretch the suspense.",
+        "refrain": "100 swings",
+        "video": "assets/archive/One-More-Swing-Extended.mp4",
+        "poster": "docs/frames/A08.jpg",
+        "posterFrame": 684,
+        "fps": 60,
+        "seconds": 17.0,
+        "frames": 1020,
+        "sound": true,
+        "project": null
+      }
+    ]
+  },
+  {
+    "category": "Everyday comedy and small wins",
+    "about": "A familiar object establishes the rule. The punchline arrives when someone tests it.",
+    "films": [
+      {
+        "id": "A01",
+        "title": "Return to Sender",
+        "story": "A cannon fires a little too close to a waiting tennis racket.",
+        "refrain": "Return to sender.",
+        "video": "assets/archive/01-Return-to-Sender.mp4",
+        "poster": "docs/frames/A01.jpg",
+        "posterFrame": 991,
+        "fps": 60,
+        "seconds": 24.0,
+        "frames": 1440,
+        "sound": true,
+        "project": null
+      },
+      {
+        "id": "A03",
+        "title": "Kindness Grows",
+        "story": "A passerby shares an umbrella with a seedling and returns to find a canopy.",
+        "refrain": "Kindness grows.",
+        "video": "assets/archive/02-Kindness-Grows.mp4",
+        "poster": "docs/frames/A03.jpg",
+        "posterFrame": 1371,
+        "fps": 60,
+        "seconds": 27.0,
+        "frames": 1620,
+        "sound": true,
+        "project": null
+      },
+      {
+        "id": "A04",
+        "title": "Read the Sign",
+        "story": "A rocket pack meets a door marked PULL.",
+        "refrain": "Read the sign.",
+        "video": "assets/archive/03-Read-the-Sign.mp4",
+        "poster": "docs/frames/A04.jpg",
+        "posterFrame": 259,
+        "fps": 60,
+        "seconds": 26.0,
+        "frames": 1560,
+        "sound": true,
+        "project": null
+      },
+      {
+        "id": "A06",
+        "title": "Snooze",
+        "story": "A spring-loaded bed launches a sleeper into a race against the clock.",
+        "refrain": "Back to bed.",
+        "video": "assets/archive/04-Snooze.mp4",
+        "poster": "docs/frames/A06.jpg",
+        "posterFrame": 159,
+        "fps": 60,
+        "seconds": 26.0,
+        "frames": 1560,
+        "sound": true,
+        "project": null
+      },
+      {
+        "id": "A07",
+        "title": "Start Small",
+        "story": "A tiny domino sets a line of increasingly heavy blocks in motion.",
+        "refrain": "Start small.",
+        "video": "assets/archive/05-Start-Small.mp4",
+        "poster": "docs/frames/A07.jpg",
+        "posterFrame": 1033,
+        "fps": 60,
+        "seconds": 31.0,
+        "frames": 1860,
+        "sound": true,
+        "project": null
+      }
+    ]
+  },
+  {
+    "category": "Early illustrated shorts",
+    "about": "Compare a night scene with its daylight version, or watch how a story reads with the soundtrack removed.",
+    "films": [
+      {
+        "id": "A11",
+        "title": "One More Step",
+        "story": "A rooftop runner crosses the line left by yesterday’s effort.",
+        "refrain": "You just beat yesterday.",
+        "video": "assets/archive/One-More-Step.mp4",
+        "poster": "docs/frames/A11.jpg",
+        "posterFrame": 129,
+        "fps": 30,
+        "seconds": 14.0,
+        "frames": 420,
+        "sound": true,
+        "project": null
+      },
+      {
+        "id": "A12",
+        "title": "One More Step · Silent",
+        "story": "The same race plays through gesture and the moving finish line alone.",
+        "refrain": "A step past yesterday",
+        "video": "assets/archive/One-More-Step-Silent.mp4",
+        "poster": "docs/frames/A12.jpg",
+        "posterFrame": 308,
+        "fps": 30,
+        "seconds": 14.0,
+        "frames": 420,
+        "sound": false,
+        "project": null
+      },
+      {
+        "id": "A13",
+        "title": "Until It Drops",
+        "story": "A basketball player keeps shooting as moonlight gives way to morning.",
+        "refrain": "One more shot",
+        "video": "assets/archive/Until-It-Drops.mp4",
+        "poster": "docs/frames/A13.jpg",
+        "posterFrame": 413,
+        "fps": 30,
+        "seconds": 15.5,
+        "frames": 465,
+        "sound": false,
+        "project": null
+      },
+      {
+        "id": "A15",
+        "title": "I’d Rather Be a Toaster",
+        "story": "A new robot employee discovers payday in a bright office.",
+        "refrain": "A change of career",
+        "video": "assets/archive/Id-Rather-Be-a-Toaster.mp4",
+        "poster": "docs/frames/A15.jpg",
+        "posterFrame": 307,
+        "fps": 30,
+        "seconds": 12.333,
+        "frames": 370,
+        "sound": true,
+        "project": null
+      },
+      {
+        "id": "A14",
+        "title": "AI Paycheck After Dark",
+        "story": "The office joke returns in a moonlit skyline with a different caption treatment.",
+        "refrain": "The first paycheck",
+        "video": "assets/archive/AI-Paycheck-After-Dark.mp4",
+        "poster": "docs/frames/A14.jpg",
+        "posterFrame": 315,
+        "fps": 30,
+        "seconds": 12.333,
+        "frames": 370,
+        "sound": true,
+        "project": null
+      }
+    ]
+  },
+  {
+    "category": "Practice scene",
+    "about": "Use this short exercise to test a new installation before starting a full episode.",
+    "films": [
+      {
+        "id": "starter",
+        "title": "Pass It On",
+        "story": "Four people pass a star. Track the wrist, airborne arc and catch.",
+        "refrain": "Pass it on.",
+        "video": "assets/archive/Pass-It-On.mp4",
+        "poster": "docs/frames/starter.jpg",
+        "posterFrame": 166,
+        "fps": 60,
+        "seconds": 9.0,
+        "frames": 540,
+        "sound": true,
+        "project": "assets/scenes/starter"
+      }
+    ]
+  }
+]
+, $=id=>document.getElementById(id), screenEl=$('screen'), film=$('film')
+let list=[],idx=0
+const runtime=f=>Number(f.seconds.toFixed(2))+' s'
+const meta=f=>f.fps+' fps · '+(!f.sound?'Silent':f.project?'Editable':'Reference')
+function node(tag,parent,msg,cls){
+ const e=document.createElement(tag);if(cls)e.className=cls;if(msg)e.textContent=msg;parent.append(e);return e
+}
+for(const g of catalog)node('option',$('group'),g.category).value=g.category
+function refresh(){
+ $('grid').replaceChildren();list=[]
+ const term=$('q').value.trim().toLowerCase(),kind=$('kind').value,group=$('group').value
+ for (const g of catalog){
+  if(group&&g.category!==group)continue
+  const matches=g.films.filter(f=>[f.title,f.story,g.category,f.refrain,f.id].join(' ').toLowerCase().includes(term)&&(!kind||(kind==='quiet'?!f.sound:kind==='edit'?!!f.project:!f.project)))
+  if(!matches.length)continue
+  const area=node('section',$('grid'),'','group')
+  node('h2',area,g.category);node('p',area,g.about)
+  const cards=node('div',area,'','grid')
+  for(const f of matches){
+   list.push(f)
+   const tile=node('button',cards,'','tile'),box=node('span',tile,'','pic'),img=node('img',box)
+   img.src=f.poster;img.loading='lazy';img.alt=''
+   node('span',box,'▶','play');node('span',box,runtime(f),'runtime');node('span',tile,f.title,'name');node('span',tile,meta(f),'meta')
+   tile.onclick=()=>show(list.indexOf(f))
+  }
+ }
+ $('howmany').textContent=list.length+' / 28 films'
+ if(!list.length)node('p',$('grid'),'No matches. Try another word or clear the filters.')
+}
+function show(i){
+ idx=(i+list.length)%list.length
+ const f=list[idx];film.pause();film.poster=f.poster;film.src=f.video
+ $('now').textContent=f.title;$('attrs').textContent=runtime(f)+' · '+meta(f);$('story').textContent=f.story;$('quote').textContent=f.refrain
+ $('links').replaceChildren()
+ for(const [text,path] of [['MP4',f.video],['Frame '+f.posterFrame,f.poster],...(f.project?[['Scene',f.project+'/scene.js'],['Score',f.project+'/score.py']]:[])])node('a',$('links'),text).href=path
+ if(!screenEl.open)screenEl.showModal()
+ screenEl.scrollTop=0;film.play().catch(()=>{})
+}
+$('prev').onclick=()=>show(idx-1);$('next').onclick=()=>show(idx+1)
+document.querySelector('.close').onclick=()=>screenEl.close()
+screenEl.onclose=()=>{film.pause();film.removeAttribute('src');film.load()}
+for(const id of ['q','group','kind'])$(id).oninput=refresh
+refresh()
+</script></body></html>

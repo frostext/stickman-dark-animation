@@ -1,0 +1,30 @@
+{
+  "title": "08 Night Shift",
+  "seconds": 34,
+  "seed": 8,
+  "classic": false,
+  "beats": [
+    1.25,
+    5.3,
+    8.33,
+    11.55,
+    16.25,
+    19.93,
+    20.63,
+    23.9,
+    28.23,
+    32.96
+  ],
+  "cues": [
+    {
+      "start": 5.3,
+      "end": 6.95,
+      "text": "SOS"
+    },
+    {
+      "start": 31.42,
+      "end": 34,
+      "text": "Someone needs your light."
+    }
+  ]
+}

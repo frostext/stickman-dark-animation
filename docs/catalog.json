@@ -1,0 +1,436 @@
+[
+  {
+    "category": "Work and creative freedom",
+    "about": "Watch what happens when the person who was judged gets to make the next decision.",
+    "films": [
+      {
+        "id": "00",
+        "title": "Room for One More",
+        "story": "Five job seekers fold rejection papers into a way out.",
+        "refrain": "We’re hiring",
+        "video": "assets/masters/Room-for-One-More.mp4",
+        "poster": "docs/frames/00.jpg",
+        "posterFrame": 1811,
+        "fps": 60,
+        "seconds": 40.0,
+        "frames": 2400,
+        "sound": true,
+        "project": "assets/scenes/00"
+      },
+      {
+        "id": "05",
+        "title": "The First Slice",
+        "story": "A novice opens a pizza cart. A familiar face applies for work.",
+        "refrain": "Start Monday.",
+        "video": "assets/masters/05-The-First-Slice.mp4",
+        "poster": "docs/frames/05.jpg",
+        "posterFrame": 2087,
+        "fps": 60,
+        "seconds": 37.0,
+        "frames": 2220,
+        "sound": true,
+        "project": "assets/scenes/05"
+      },
+      {
+        "id": "06",
+        "title": "One More Audition",
+        "story": "Three failed solos become a band when a fourth performer counts them in.",
+        "refrain": "Together.",
+        "video": "assets/masters/06-One-More-Audition.mp4",
+        "poster": "docs/frames/06.jpg",
+        "posterFrame": 1152,
+        "fps": 60,
+        "seconds": 31.0,
+        "frames": 1860,
+        "sound": true,
+        "project": "assets/scenes/06"
+      },
+      {
+        "id": "03",
+        "title": "Cut the Strings",
+        "story": "Four puppets take the strings that controlled them and invent a game.",
+        "refrain": "Your move.",
+        "video": "assets/masters/03-Cut-the-Strings.mp4",
+        "poster": "docs/frames/03.jpg",
+        "posterFrame": 903,
+        "fps": 60,
+        "seconds": 30.0,
+        "frames": 1800,
+        "sound": true,
+        "project": "assets/scenes/03"
+      }
+    ]
+  },
+  {
+    "category": "Teamwork and rescue",
+    "about": "Follow the handoff. At least one person has to change course for the group to succeed.",
+    "films": [
+      {
+        "id": "01",
+        "title": "Bring the Finish Line",
+        "story": "One runner falls. Three rivals lift something nobody expected to move.",
+        "refrain": "We finish together.",
+        "video": "assets/masters/01-Bring-the-Finish-Line.mp4",
+        "poster": "docs/frames/01.jpg",
+        "posterFrame": 1546,
+        "fps": 60,
+        "seconds": 31.0,
+        "frames": 1860,
+        "sound": true,
+        "project": "assets/scenes/01"
+      },
+      {
+        "id": "02",
+        "title": "Light Travels",
+        "story": "A rooftop blackout spreads across the city. So does a single spark.",
+        "refrain": "Light travels.",
+        "video": "assets/masters/02-Light-Travels.mp4",
+        "poster": "docs/frames/02.jpg",
+        "posterFrame": 1614,
+        "fps": 60,
+        "seconds": 30.0,
+        "frames": 1800,
+        "sound": true,
+        "project": "assets/scenes/02"
+      },
+      {
+        "id": "08",
+        "title": "Night Shift",
+        "story": "A boat approaches the rocks while three cyclists power a broken lighthouse.",
+        "refrain": "Someone needs your light.",
+        "video": "assets/masters/08-Night-Shift.mp4",
+        "poster": "docs/frames/08.jpg",
+        "posterFrame": 1712,
+        "fps": 60,
+        "seconds": 34.0,
+        "frames": 2040,
+        "sound": true,
+        "project": "assets/scenes/08"
+      },
+      {
+        "id": "07",
+        "title": "Let Go",
+        "story": "Four balloonists weigh their baggage against a wall of peaks.",
+        "refrain": "Let go. Rise together.",
+        "video": "assets/masters/07-Let-Go.mp4",
+        "poster": "docs/frames/07.jpg",
+        "posterFrame": 360,
+        "fps": 60,
+        "seconds": 33.0,
+        "frames": 1980,
+        "sound": true,
+        "project": "assets/scenes/07"
+      }
+    ]
+  },
+  {
+    "category": "Failure and second chances",
+    "about": "Keep an eye on the trace each attempt leaves behind.",
+    "films": [
+      {
+        "id": "04",
+        "title": "Every Hit Counted",
+        "story": "The smallest miner steps up to a rock covered in everyone else’s cracks.",
+        "refrain": "Every hit counted.",
+        "video": "assets/masters/04-Every-Hit-Counted.mp4",
+        "poster": "docs/frames/04.jpg",
+        "posterFrame": 1415,
+        "fps": 60,
+        "seconds": 32.0,
+        "frames": 1920,
+        "sound": true,
+        "project": "assets/scenes/04"
+      },
+      {
+        "id": "09",
+        "title": "The Cracked Pot",
+        "story": "A carrier finishes empty-handed. The camera goes back to find the missing water.",
+        "refrain": "Look what you grew.",
+        "video": "assets/masters/09-The-Cracked-Pot.mp4",
+        "poster": "docs/frames/09.jpg",
+        "posterFrame": 1702,
+        "fps": 60,
+        "seconds": 33.0,
+        "frames": 1980,
+        "sound": true,
+        "project": "assets/scenes/09"
+      },
+      {
+        "id": "10",
+        "title": "Test Flight 04",
+        "story": "Four engineers find a use for three crashed rockets.",
+        "refrain": "Built from every failure.",
+        "video": "assets/masters/10-Test-Flight-04.mp4",
+        "poster": "docs/frames/10.jpg",
+        "posterFrame": 1486,
+        "fps": 60,
+        "seconds": 40.0,
+        "frames": 2400,
+        "sound": true,
+        "project": "assets/scenes/10"
+      },
+      {
+        "id": "A10",
+        "title": "Stepping Stones",
+        "story": "A crowd throws insults into a pit. Each one becomes a foothold.",
+        "refrain": "Another insult, another step",
+        "video": "assets/archive/Stepping-Stones.mp4",
+        "poster": "docs/frames/A10.jpg",
+        "posterFrame": 855,
+        "fps": 60,
+        "seconds": 19.5,
+        "frames": 1170,
+        "sound": true,
+        "project": null
+      }
+    ]
+  },
+  {
+    "category": "Split-screen choices",
+    "about": "Two simultaneous paths let the viewer compare decisions. The two mining cuts change the build-up to the same reveal.",
+    "films": [
+      {
+        "id": "A00",
+        "title": "Motivation and Discipline",
+        "story": "Two climbers take different routes to the same flag.",
+        "refrain": "Together.",
+        "video": "assets/archive/01-Motivation-and-Discipline.mp4",
+        "poster": "docs/frames/A00.jpg",
+        "posterFrame": 250,
+        "fps": 60,
+        "seconds": 18.0,
+        "frames": 1080,
+        "sound": true,
+        "project": null
+      },
+      {
+        "id": "A02",
+        "title": "Cash Out",
+        "story": "One miner keeps betting. The other carries a gem out of the mine.",
+        "refrain": "Thanks for the tip.",
+        "video": "assets/archive/02-Cash-Out.mp4",
+        "poster": "docs/frames/A02.jpg",
+        "posterFrame": 495,
+        "fps": 60,
+        "seconds": 18.0,
+        "frames": 1080,
+        "sound": true,
+        "project": null
+      },
+      {
+        "id": "A05",
+        "title": "The Comeback",
+        "story": "One runner clears the fire. The other gets another attempt.",
+        "refrain": "Try again.",
+        "video": "assets/archive/03-The-Comeback.mp4",
+        "poster": "docs/frames/A05.jpg",
+        "posterFrame": 245,
+        "fps": 60,
+        "seconds": 18.0,
+        "frames": 1080,
+        "sound": true,
+        "project": null
+      },
+      {
+        "id": "A09",
+        "title": "One More Swing",
+        "story": "One miner quits at 99. The second raises the pickaxe once more.",
+        "refrain": "One more.",
+        "video": "assets/archive/One-More-Swing.mp4",
+        "poster": "docs/frames/A09.jpg",
+        "posterFrame": 500,
+        "fps": 60,
+        "seconds": 14.0,
+        "frames": 840,
+        "sound": true,
+        "project": null
+      },
+      {
+        "id": "A08",
+        "title": "One More Swing · Extended",
+        "story": "The extra three seconds start the count earlier and stretch the suspense.",
+        "refrain": "100 swings",
+        "video": "assets/archive/One-More-Swing-Extended.mp4",
+        "poster": "docs/frames/A08.jpg",
+        "posterFrame": 684,
+        "fps": 60,
+        "seconds": 17.0,
+        "frames": 1020,
+        "sound": true,
+        "project": null
+      }
+    ]
+  },
+  {
+    "category": "Everyday comedy and small wins",
+    "about": "A familiar object establishes the rule. The punchline arrives when someone tests it.",
+    "films": [
+      {
+        "id": "A01",
+        "title": "Return to Sender",
+        "story": "A cannon fires a little too close to a waiting tennis racket.",
+        "refrain": "Return to sender.",
+        "video": "assets/archive/01-Return-to-Sender.mp4",
+        "poster": "docs/frames/A01.jpg",
+        "posterFrame": 991,
+        "fps": 60,
+        "seconds": 24.0,
+        "frames": 1440,
+        "sound": true,
+        "project": null
+      },
+      {
+        "id": "A03",
+        "title": "Kindness Grows",
+        "story": "A passerby shares an umbrella with a seedling and returns to find a canopy.",
+        "refrain": "Kindness grows.",
+        "video": "assets/archive/02-Kindness-Grows.mp4",
+        "poster": "docs/frames/A03.jpg",
+        "posterFrame": 1371,
+        "fps": 60,
+        "seconds": 27.0,
+        "frames": 1620,
+        "sound": true,
+        "project": null
+      },
+      {
+        "id": "A04",
+        "title": "Read the Sign",
+        "story": "A rocket pack meets a door marked PULL.",
+        "refrain": "Read the sign.",
+        "video": "assets/archive/03-Read-the-Sign.mp4",
+        "poster": "docs/frames/A04.jpg",
+        "posterFrame": 259,
+        "fps": 60,
+        "seconds": 26.0,
+        "frames": 1560,
+        "sound": true,
+        "project": null
+      },
+      {
+        "id": "A06",
+        "title": "Snooze",
+        "story": "A spring-loaded bed launches a sleeper into a race against the clock.",
+        "refrain": "Back to bed.",
+        "video": "assets/archive/04-Snooze.mp4",
+        "poster": "docs/frames/A06.jpg",
+        "posterFrame": 159,
+        "fps": 60,
+        "seconds": 26.0,
+        "frames": 1560,
+        "sound": true,
+        "project": null
+      },
+      {
+        "id": "A07",
+        "title": "Start Small",
+        "story": "A tiny domino sets a line of increasingly heavy blocks in motion.",
+        "refrain": "Start small.",
+        "video": "assets/archive/05-Start-Small.mp4",
+        "poster": "docs/frames/A07.jpg",
+        "posterFrame": 1033,
+        "fps": 60,
+        "seconds": 31.0,
+        "frames": 1860,
+        "sound": true,
+        "project": null
+      }
+    ]
+  },
+  {
+    "category": "Early illustrated shorts",
+    "about": "Compare a night scene with its daylight version, or watch how a story reads with the soundtrack removed.",
+    "films": [
+      {
+        "id": "A11",
+        "title": "One More Step",
+        "story": "A rooftop runner crosses the line left by yesterday’s effort.",
+        "refrain": "You just beat yesterday.",
+        "video": "assets/archive/One-More-Step.mp4",
+        "poster": "docs/frames/A11.jpg",
+        "posterFrame": 129,
+        "fps": 30,
+        "seconds": 14.0,
+        "frames": 420,
+        "sound": true,
+        "project": null
+      },
+      {
+        "id": "A12",
+        "title": "One More Step · Silent",
+        "story": "The same race plays through gesture and the moving finish line alone.",
+        "refrain": "A step past yesterday",
+        "video": "assets/archive/One-More-Step-Silent.mp4",
+        "poster": "docs/frames/A12.jpg",
+        "posterFrame": 308,
+        "fps": 30,
+        "seconds": 14.0,
+        "frames": 420,
+        "sound": false,
+        "project": null
+      },
+      {
+        "id": "A13",
+        "title": "Until It Drops",
+        "story": "A basketball player keeps shooting as moonlight gives way to morning.",
+        "refrain": "One more shot",
+        "video": "assets/archive/Until-It-Drops.mp4",
+        "poster": "docs/frames/A13.jpg",
+        "posterFrame": 413,
+        "fps": 30,
+        "seconds": 15.5,
+        "frames": 465,
+        "sound": false,
+        "project": null
+      },
+      {
+        "id": "A15",
+        "title": "I’d Rather Be a Toaster",
+        "story": "A new robot employee discovers payday in a bright office.",
+        "refrain": "A change of career",
+        "video": "assets/archive/Id-Rather-Be-a-Toaster.mp4",
+        "poster": "docs/frames/A15.jpg",
+        "posterFrame": 307,
+        "fps": 30,
+        "seconds": 12.333,
+        "frames": 370,
+        "sound": true,
+        "project": null
+      },
+      {
+        "id": "A14",
+        "title": "AI Paycheck After Dark",
+        "story": "The office joke returns in a moonlit skyline with a different caption treatment.",
+        "refrain": "The first paycheck",
+        "video": "assets/archive/AI-Paycheck-After-Dark.mp4",
+        "poster": "docs/frames/A14.jpg",
+        "posterFrame": 315,
+        "fps": 30,
+        "seconds": 12.333,
+        "frames": 370,
+        "sound": true,
+        "project": null
+      }
+    ]
+  },
+  {
+    "category": "Practice scene",
+    "about": "Use this short exercise to test a new installation before starting a full episode.",
+    "films": [
+      {
+        "id": "starter",
+        "title": "Pass It On",
+        "story": "Four people pass a star. Track the wrist, airborne arc and catch.",
+        "refrain": "Pass it on.",
+        "video": "assets/archive/Pass-It-On.mp4",
+        "poster": "docs/frames/starter.jpg",
+        "posterFrame": 166,
+        "fps": 60,
+        "seconds": 9.0,
+        "frames": 540,
+        "sound": true,
+        "project": "assets/scenes/starter"
+      }
+    ]
+  }
+]

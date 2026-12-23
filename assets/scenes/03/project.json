@@ -1,0 +1,45 @@
+{
+  "title": "03 Cut the Strings",
+  "seconds": 30,
+  "seed": 3,
+  "classic": false,
+  "beats": [
+    1.66,
+    4.05,
+    10.6,
+    13.51,
+    14.97,
+    16.31,
+    17.68,
+    20.7,
+    23.61,
+    28.55
+  ],
+  "cues": [
+    {
+      "start": 0,
+      "end": 1.66,
+      "text": "SMILE"
+    },
+    {
+      "start": 1.66,
+      "end": 4.05,
+      "text": "BOW"
+    },
+    {
+      "start": 4.05,
+      "end": 7.39,
+      "text": "DANCE"
+    },
+    {
+      "start": 15.68,
+      "end": 17.6,
+      "text": "OBEY"
+    },
+    {
+      "start": 26.63,
+      "end": 30,
+      "text": "Your move."
+    }
+  ]
+}

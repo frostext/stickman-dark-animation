@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Glow Reels"
+  short_description: "Animate ensemble stick-figure stories at 60 fps"
+  default_prompt: "Use $create-glow-reels to make an original 35-second vertical story about a setback, with four interacting characters, a visual reversal and synced music."

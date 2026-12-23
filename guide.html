@@ -1,0 +1,463 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>@shade.dailyy • Production guide</title><style>*{box-sizing:border-box}body{background:#0a0b0e;color:#e5e7eb;margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1010px;margin:auto;padding:18px 28px 75px}a{color:#ffda78;text-underline-offset:4px;text-decoration-thickness:1px}a:hover{color:#fff}h1 a{color:white;text-decoration:none}h1{font-size:clamp(39px,7vw,72px);letter-spacing:-.06em;margin:30px 0 4px;line-height:1.1}h2,h3{line-height:1.2;letter-spacing:-.03em}h2{font-size:34px;border-top:1px solid #393b40;padding-top:32px;margin-top:54px}h3{margin-top:38px;font-size:24px}h1+p{font-size:20px;color:#bcc2ca}img{width:100%;border-radius:12px;margin:10px 0 0}code{font-size:.9em;color:#9bece1;background:#172225;border-radius:4px;padding:2px 4px;overflow-wrap:anywhere}pre{background:#11191e;border:1px solid #22333b;border-radius:10px;padding:16px;overflow:auto}pre code{background:none;overflow-wrap:normal;padding:0}table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid #303036;text-align:left;padding:12px 14px;vertical-align:top}td:first-child{min-width:145px}th{font-size:12px;color:#abafb9;text-transform:uppercase;letter-spacing:.07em;background:#181a20}.scroll{overflow-x:auto;margin-bottom:26px}blockquote{border-left:3px solid #ffce45;padding:1px 20px;background:#1a1a19;color:#fff0c2;margin:12px 0}li{margin:9px 0}strong{color:#f7f7f7}a strong{color:inherit}em{color:#d2d8ee}@media(max-width:600px){main{padding:7px 16px 40px}td,th{padding:8px}table{font-size:14px}body{font-size:15px}h2{font-size:28px}}
+</style></head><body><main><h1 id="shadedailyy"><a href="https://www.instagram.com/shade.dailyy/">@shade.dailyy</a></h1>
+<p><strong>Glow Reels</strong> · A filmmaking skill for animated stories told through movement, music and a few words.</p>
+<p><a href="#film-library"><img src="docs/showcase.gif" alt="Four scenes in motion. A miner opens a gemstone, a band takes the stage, a balloon climbs and a rocket launches."></a></p>
+<p><strong><a href="#film-library">Watch the films</a></strong> · <strong><a href="#quick-start">Make a reel</a></strong> · <strong><a href="#give-the-skill-to-an-agent">Use with an agent</a></strong> · <strong><a href="#inside-one-more-audition">Study a scene</a></strong> · <strong><a href="#production-guides">Production guides</a></strong></p>
+<p>A runner falls, so the other competitors carry the finish line back. A job applicant gets turned away, then finds the interviewer at his own door. In these films the object you see at the beginning tells you what changed at the end.</p>
+<p>This repository contains <strong>28 videos</strong> spanning 11 minutes and 27 seconds, <strong>11 editable short films</strong>, a <strong>nine-second practice scene</strong>, and <strong>16 earlier reference cuts</strong>. The production engine draws every frame locally and synthesizes the music and effects.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Start here</th>
+<th>What you can do</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="assets/masters/Room-for-One-More.mp4">Room for One More</a></td>
+<td>Watch five applicants turn rejection letters into paper planes. <a href="assets/scenes/00/scene.js">Open the original scene</a>.</td>
+</tr>
+<tr>
+<td><a href="assets/archive/Stepping-Stones.mp4">Stepping Stones</a></td>
+<td>Study the earlier ensemble story. Each insult lands somewhere the main character can stand.</td>
+</tr>
+<tr>
+<td><a href="assets/archive/Pass-It-On.mp4">Pass It On</a></td>
+<td>Rebuild a four-person handoff, change the color of the star and time the catch.</td>
+</tr>
+<tr>
+<td><a href="gallery.html">Local screening room</a></td>
+<td>After downloading the repository, open <code>gallery.html</code> in a browser. Search, filter, play films and open the corresponding source files.</td>
+</tr>
+</tbody></table></div>
+<h2 id="quick-start">Quick start</h2>
+<p>Use a local copy of this folder. Keep <code>README.md</code>, <code>SKILL.md</code>, <code>assets/</code>, <code>docs/</code> and <code>scripts/</code> together. The README links to files in the repository. To watch without installing anything, open the downloaded <code>gallery.html</code> or an MP4 directly.</p>
+<p>For rendering, install <strong>Python 3.12</strong>, <strong>Node.js with npm</strong>, and <strong>FFmpeg with ffprobe, libx264 and AAC</strong>. Run these commands from the folder containing <code>SKILL.md</code>. Use trusted scene and score files because the renderer executes them.</p>
+<pre><code class="language-sh">python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install -r requirements.txt
+npm install --include=optional --no-audit --no-fund
+python3 scripts/reel.py doctor
+python3 scripts/check_bundle.py
+</code></pre>
+<p>On Windows, activate the environment with <code>.venv\Scripts\Activate.ps1</code> in PowerShell and use <code>python</code> for the remaining Python commands. See <a href="references/running.md">setup and font options</a> if a tool is missing.</p>
+<h3 id="make-the-nine-second-test-film">Make the nine-second test film</h3>
+<pre><code class="language-sh">python3 scripts/reel.py new starter ../relay
+python3 scripts/reel.py board ../relay ../relay-board.jpg
+python3 scripts/reel.py frame ../relay ../catch.png 93
+python3 scripts/reel.py draft ../relay ../relay-draft
+python3 scripts/reel.py render ../relay ../relay-final
+</code></pre>
+<p>The first catch happens at <strong>frame 93</strong>, or <strong>1.55 seconds</strong>. Compare your still with the <a href="assets/archive/Pass-It-On.mp4">reference MP4</a>. The full render writes <code>../relay-final/final.mp4</code>. The draft uses 540 × 960 at 15 fps for quick timing checks. Use fresh output paths on each iteration.</p>
+<h3 id="start-an-original-story">Start an original story</h3>
+<p>Copy an existing project when its mechanics suit the idea. For a job story, try <code>python3 scripts/reel.py new 05 ../new-story</code>. Edit the three files in the new directory.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>What to change</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="assets/scenes/05/project.json">project.json</a></td>
+<td>Title, duration, random seed, review moments and caption windows.</td>
+</tr>
+<tr>
+<td><a href="assets/scenes/05/scene.js">scene.js</a></td>
+<td>Characters, poses, motion paths, prop ownership, camera, lighting and visible words. End with the same duration as the manifest.</td>
+</tr>
+<tr>
+<td><a href="assets/scenes/05/score.py">score.py</a></td>
+<td>Melody, rhythm, timed effects and the pause before the payoff.</td>
+</tr>
+</tbody></table></div>
+<p>A cue in the manifest tells the reviewer <strong>when to look</strong>. The drawing code controls <strong>what appears</strong>. Change both when revising text. For a lighter starting point, use the <a href="assets/scenes/starter/scene.js">annotated practice scene</a>.</p>
+<h2 id="give-the-skill-to-an-agent">Give the skill to an agent</h2>
+<p>Point a coding agent at <a href="SKILL.md">SKILL.md</a>. For a local Codex installation, place the folder named <code>create-glow-reels</code> under <code>~/.codex/skills/</code>, open a new session and invoke <code>$create-glow-reels</code>. An agent with shell access can also work directly from the extracted folder.</p>
+<blockquote>
+<p>Use $create-glow-reels to make an original 34-second vertical film. Four coworkers are trapped in a blackout. A mistake in the first second should help someone in the last shot. Give each person a distinct action, make the second attempt funny, and let the audience understand the ending before the final line. Study Light Travels and Night Shift for timing. Create a new scene and score, render at 1080 × 1920 and 60 fps, then inspect the final picture and sound. Return the finished MP4.</p>
+</blockquote>
+<h2 id="film-library">Film library</h2>
+<p>The stills appear in the same order as the rows below them. <strong>Film titles open MP4s.</strong> Each <strong>frame</strong> link opens a still from that cut. <strong>Source</strong> leads to a rebuildable project. A dash marks a finished reference. Refrains include on-screen lines and short descriptions of recurring visual ideas. Some give away the ending.</p>
+<p><a href="#work-and-creative-freedom">Work</a> · <a href="#teamwork-and-rescue">Teamwork</a> · <a href="#failure-and-second-chances">Failure</a> · <a href="#split-screen-choices">Split screen</a> · <a href="#everyday-comedy-and-small-wins">Comedy</a> · <a href="#early-illustrated-shorts">Early shorts</a> · <a href="#practice-scene">Practice</a></p>
+<h3 id="work-and-creative-freedom">Work and creative freedom</h3>
+<p>Watch what happens when the person who was judged gets to make the next decision.</p>
+<p><img src="docs/collection-1.jpg" alt="Room for One More, The First Slice, One More Audition, Cut the Strings"></p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Film and length</th>
+<th>Story</th>
+<th>Refrain</th>
+<th>Study</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="assets/masters/Room-for-One-More.mp4"><strong>Room for One More</strong></a><br>40 s</td>
+<td>Five job seekers fold rejection papers into a way out.</td>
+<td><em>We’re hiring</em></td>
+<td><a href="docs/frames/00.jpg">Frame</a> · <a href="assets/scenes/00">Source</a></td>
+</tr>
+<tr>
+<td><a href="assets/masters/05-The-First-Slice.mp4"><strong>The First Slice</strong></a><br>37 s</td>
+<td>A novice opens a pizza cart. A familiar face applies for work.</td>
+<td><em>Start Monday.</em></td>
+<td><a href="docs/frames/05.jpg">Frame</a> · <a href="assets/scenes/05">Source</a></td>
+</tr>
+<tr>
+<td><a href="assets/masters/06-One-More-Audition.mp4"><strong>One More Audition</strong></a><br>31 s</td>
+<td>Three failed solos become a band when a fourth performer counts them in.</td>
+<td><em>Together.</em></td>
+<td><a href="docs/frames/06.jpg">Frame</a> · <a href="assets/scenes/06">Source</a></td>
+</tr>
+<tr>
+<td><a href="assets/masters/03-Cut-the-Strings.mp4"><strong>Cut the Strings</strong></a><br>30 s</td>
+<td>Four puppets take the strings that controlled them and invent a game.</td>
+<td><em>Your move.</em></td>
+<td><a href="docs/frames/03.jpg">Frame</a> · <a href="assets/scenes/03">Source</a></td>
+</tr>
+</tbody></table></div>
+<h3 id="teamwork-and-rescue">Teamwork and rescue</h3>
+<p>Follow the handoff. At least one person has to change course for the group to succeed.</p>
+<p><img src="docs/collection-2.jpg" alt="Bring the Finish Line, Light Travels, Night Shift, Let Go"></p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Film and length</th>
+<th>Story</th>
+<th>Refrain</th>
+<th>Study</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="assets/masters/01-Bring-the-Finish-Line.mp4"><strong>Bring the Finish Line</strong></a><br>31 s</td>
+<td>One runner falls. Three rivals lift something nobody expected to move.</td>
+<td><em>We finish together.</em></td>
+<td><a href="docs/frames/01.jpg">Frame</a> · <a href="assets/scenes/01">Source</a></td>
+</tr>
+<tr>
+<td><a href="assets/masters/02-Light-Travels.mp4"><strong>Light Travels</strong></a><br>30 s</td>
+<td>A rooftop blackout spreads across the city. So does a single spark.</td>
+<td><em>Light travels.</em></td>
+<td><a href="docs/frames/02.jpg">Frame</a> · <a href="assets/scenes/02">Source</a></td>
+</tr>
+<tr>
+<td><a href="assets/masters/08-Night-Shift.mp4"><strong>Night Shift</strong></a><br>34 s</td>
+<td>A boat approaches the rocks while three cyclists power a broken lighthouse.</td>
+<td><em>Someone needs your light.</em></td>
+<td><a href="docs/frames/08.jpg">Frame</a> · <a href="assets/scenes/08">Source</a></td>
+</tr>
+<tr>
+<td><a href="assets/masters/07-Let-Go.mp4"><strong>Let Go</strong></a><br>33 s</td>
+<td>Four balloonists weigh their baggage against a wall of peaks.</td>
+<td><em>Let go. Rise together.</em></td>
+<td><a href="docs/frames/07.jpg">Frame</a> · <a href="assets/scenes/07">Source</a></td>
+</tr>
+</tbody></table></div>
+<h3 id="failure-and-second-chances">Failure and second chances</h3>
+<p>Keep an eye on the trace each attempt leaves behind.</p>
+<p><img src="docs/collection-3.jpg" alt="Every Hit Counted, The Cracked Pot, Test Flight 04, Stepping Stones"></p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Film and length</th>
+<th>Story</th>
+<th>Refrain</th>
+<th>Study</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="assets/masters/04-Every-Hit-Counted.mp4"><strong>Every Hit Counted</strong></a><br>32 s</td>
+<td>The smallest miner steps up to a rock covered in everyone else’s cracks.</td>
+<td><em>Every hit counted.</em></td>
+<td><a href="docs/frames/04.jpg">Frame</a> · <a href="assets/scenes/04">Source</a></td>
+</tr>
+<tr>
+<td><a href="assets/masters/09-The-Cracked-Pot.mp4"><strong>The Cracked Pot</strong></a><br>33 s</td>
+<td>A carrier finishes empty-handed. The camera goes back to find the missing water.</td>
+<td><em>Look what you grew.</em></td>
+<td><a href="docs/frames/09.jpg">Frame</a> · <a href="assets/scenes/09">Source</a></td>
+</tr>
+<tr>
+<td><a href="assets/masters/10-Test-Flight-04.mp4"><strong>Test Flight 04</strong></a><br>40 s</td>
+<td>Four engineers find a use for three crashed rockets.</td>
+<td><em>Built from every failure.</em></td>
+<td><a href="docs/frames/10.jpg">Frame</a> · <a href="assets/scenes/10">Source</a></td>
+</tr>
+<tr>
+<td><a href="assets/archive/Stepping-Stones.mp4"><strong>Stepping Stones</strong></a><br>19.5 s</td>
+<td>A crowd throws insults into a pit. Each one becomes a foothold.</td>
+<td><em>Another insult, another step</em></td>
+<td><a href="docs/frames/A10.jpg">Frame</a> · —</td>
+</tr>
+</tbody></table></div>
+<h3 id="split-screen-choices">Split-screen choices</h3>
+<p>Two simultaneous paths let the viewer compare decisions. The two mining cuts change the build-up to the same reveal.</p>
+<p><img src="docs/collection-4.jpg" alt="Motivation and Discipline, Cash Out, The Comeback, One More Swing, One More Swing · Extended"></p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Film and length</th>
+<th>Story</th>
+<th>Refrain</th>
+<th>Study</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="assets/archive/01-Motivation-and-Discipline.mp4"><strong>Motivation and Discipline</strong></a><br>18 s</td>
+<td>Two climbers take different routes to the same flag.</td>
+<td><em>Together.</em></td>
+<td><a href="docs/frames/A00.jpg">Frame</a> · —</td>
+</tr>
+<tr>
+<td><a href="assets/archive/02-Cash-Out.mp4"><strong>Cash Out</strong></a><br>18 s</td>
+<td>One miner keeps betting. The other carries a gem out of the mine.</td>
+<td><em>Thanks for the tip.</em></td>
+<td><a href="docs/frames/A02.jpg">Frame</a> · —</td>
+</tr>
+<tr>
+<td><a href="assets/archive/03-The-Comeback.mp4"><strong>The Comeback</strong></a><br>18 s</td>
+<td>One runner clears the fire. The other gets another attempt.</td>
+<td><em>Try again.</em></td>
+<td><a href="docs/frames/A05.jpg">Frame</a> · —</td>
+</tr>
+<tr>
+<td><a href="assets/archive/One-More-Swing.mp4"><strong>One More Swing</strong></a><br>14 s</td>
+<td>One miner quits at 99. The second raises the pickaxe once more.</td>
+<td><em>One more.</em></td>
+<td><a href="docs/frames/A09.jpg">Frame</a> · —</td>
+</tr>
+<tr>
+<td><a href="assets/archive/One-More-Swing-Extended.mp4"><strong>One More Swing · Extended</strong></a><br>17 s</td>
+<td>The extra three seconds start the count earlier and stretch the suspense.</td>
+<td><em>100 swings</em></td>
+<td><a href="docs/frames/A08.jpg">Frame</a> · —</td>
+</tr>
+</tbody></table></div>
+<h3 id="everyday-comedy-and-small-wins">Everyday comedy and small wins</h3>
+<p>A familiar object establishes the rule. The punchline arrives when someone tests it.</p>
+<p><img src="docs/collection-5.jpg" alt="Return to Sender, Kindness Grows, Read the Sign, Snooze, Start Small"></p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Film and length</th>
+<th>Story</th>
+<th>Refrain</th>
+<th>Study</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="assets/archive/01-Return-to-Sender.mp4"><strong>Return to Sender</strong></a><br>24 s</td>
+<td>A cannon fires a little too close to a waiting tennis racket.</td>
+<td><em>Return to sender.</em></td>
+<td><a href="docs/frames/A01.jpg">Frame</a> · —</td>
+</tr>
+<tr>
+<td><a href="assets/archive/02-Kindness-Grows.mp4"><strong>Kindness Grows</strong></a><br>27 s</td>
+<td>A passerby shares an umbrella with a seedling and returns to find a canopy.</td>
+<td><em>Kindness grows.</em></td>
+<td><a href="docs/frames/A03.jpg">Frame</a> · —</td>
+</tr>
+<tr>
+<td><a href="assets/archive/03-Read-the-Sign.mp4"><strong>Read the Sign</strong></a><br>26 s</td>
+<td>A rocket pack meets a door marked PULL.</td>
+<td><em>Read the sign.</em></td>
+<td><a href="docs/frames/A04.jpg">Frame</a> · —</td>
+</tr>
+<tr>
+<td><a href="assets/archive/04-Snooze.mp4"><strong>Snooze</strong></a><br>26 s</td>
+<td>A spring-loaded bed launches a sleeper into a race against the clock.</td>
+<td><em>Back to bed.</em></td>
+<td><a href="docs/frames/A06.jpg">Frame</a> · —</td>
+</tr>
+<tr>
+<td><a href="assets/archive/05-Start-Small.mp4"><strong>Start Small</strong></a><br>31 s</td>
+<td>A tiny domino sets a line of increasingly heavy blocks in motion.</td>
+<td><em>Start small.</em></td>
+<td><a href="docs/frames/A07.jpg">Frame</a> · —</td>
+</tr>
+</tbody></table></div>
+<h3 id="early-illustrated-shorts">Early illustrated shorts</h3>
+<p>Compare a night scene with its daylight version, or watch how a story reads with the soundtrack removed.</p>
+<p><img src="docs/collection-6.jpg" alt="One More Step, One More Step · Silent, Until It Drops, I’d Rather Be a Toaster, AI Paycheck After Dark"></p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Film and length</th>
+<th>Story</th>
+<th>Refrain</th>
+<th>Study</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="assets/archive/One-More-Step.mp4"><strong>One More Step</strong></a><br>14 s</td>
+<td>A rooftop runner crosses the line left by yesterday’s effort.</td>
+<td><em>You just beat yesterday.</em></td>
+<td><a href="docs/frames/A11.jpg">Frame</a> · —</td>
+</tr>
+<tr>
+<td><a href="assets/archive/One-More-Step-Silent.mp4"><strong>One More Step · Silent</strong></a><br>14 s · silent</td>
+<td>The same race plays through gesture and the moving finish line alone.</td>
+<td><em>A step past yesterday</em></td>
+<td><a href="docs/frames/A12.jpg">Frame</a> · —</td>
+</tr>
+<tr>
+<td><a href="assets/archive/Until-It-Drops.mp4"><strong>Until It Drops</strong></a><br>15.5 s · silent</td>
+<td>A basketball player keeps shooting as moonlight gives way to morning.</td>
+<td><em>One more shot</em></td>
+<td><a href="docs/frames/A13.jpg">Frame</a> · —</td>
+</tr>
+<tr>
+<td><a href="assets/archive/Id-Rather-Be-a-Toaster.mp4"><strong>I’d Rather Be a Toaster</strong></a><br>12.33 s</td>
+<td>A new robot employee discovers payday in a bright office.</td>
+<td><em>A change of career</em></td>
+<td><a href="docs/frames/A15.jpg">Frame</a> · —</td>
+</tr>
+<tr>
+<td><a href="assets/archive/AI-Paycheck-After-Dark.mp4"><strong>AI Paycheck After Dark</strong></a><br>12.33 s</td>
+<td>The office joke returns in a moonlit skyline with a different caption treatment.</td>
+<td><em>The first paycheck</em></td>
+<td><a href="docs/frames/A14.jpg">Frame</a> · —</td>
+</tr>
+</tbody></table></div>
+<h3 id="practice-scene">Practice scene</h3>
+<p>Use this short exercise to test a new installation before starting a full episode.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Film and length</th>
+<th>Story</th>
+<th>Refrain</th>
+<th>Study</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="assets/archive/Pass-It-On.mp4"><strong>Pass It On</strong></a><br>9 s</td>
+<td>Four people pass a star. Track the wrist, airborne arc and catch.</td>
+<td><em>Pass it on.</em></td>
+<td><a href="docs/frames/starter.jpg">Frame</a> · <a href="assets/scenes/starter">Source</a></td>
+</tr>
+</tbody></table></div>
+<p>All 28 videos are vertical 1080 × 1920. The 11 principal projects and the practice scene run at 60 fps. The five early illustrated cuts run at 30 fps. <a href="docs/catalog.json">Catalog data</a> includes frame counts, sound availability, still positions and source paths for each film.</p>
+<h2 id="inside-one-more-audition">Inside One More Audition</h2>
+<p>Three musicians are rejected separately. A small conductor brings them back. The audience hears the solution as the instruments enter one at a time.</p>
+<p><img src="docs/audition.jpg" alt="Four moments from the audition. A judge rejects a solo, the conductor gives the count, the band plays, and the verdict changes."></p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Story beat</th>
+<th>Time</th>
+<th>What to look and listen for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Three interruptions</td>
+<td>2.17, 4.89, 7.61 s</td>
+<td>The red votes stop the solos. Each abrupt silence makes the next entrance feel riskier.</td>
+</tr>
+<tr>
+<td>A new plan</td>
+<td>12.60 s</td>
+<td>The conductor gives four cues. At 125 BPM each beat takes 0.48 seconds.</td>
+</tr>
+<tr>
+<td>The band forms</td>
+<td>14.52, 16.44, 18.36 s</td>
+<td>Drums, guitar and piano return in the same order as the auditions. Each new player keeps the others audible.</td>
+</tr>
+<tr>
+<td>The room changes</td>
+<td>22.64, 23.12, 23.60 s</td>
+<td>The three judges change their votes one beat apart. Watch the performers keep playing.</td>
+</tr>
+</tbody></table></div>
+<p><a href="assets/masters/06-One-More-Audition.mp4">Play the film</a> · <a href="assets/scenes/06/scene.js">Read the staging</a> · <a href="assets/scenes/06/score.py">Read the score</a> · <a href="assets/masters/06.flac">Listen to the lossless mix</a> · <a href="assets/maps/06-audio.csv">Check cue times</a> · <a href="assets/masters/06-board.jpg">See the board</a></p>
+<p>To inspect an exact moment, use <code>python3 scripts/reel.py inspect 06 871</code>. The nearest frame to the first downbeat is 871. The music begins at sample 696,960. At 60 fps and 48 kHz, each frame spans 800 samples. Calculating from the original beat time prevents drift over a long phrase.</p>
+<h2 id="how-a-film-is-made">How a film is made</h2>
+<ol>
+<li><strong>Start with the last image.</strong> Write what the audience assumes at the opening and what the same object will mean at the end. Try watching the reversal without the final caption.</li>
+<li><strong>Assign each person a decision.</strong> Separate the person who struggles, the one who notices and the one who takes a risk. Keep accessories and screen direction consistent.</li>
+<li><strong>Block the action.</strong> Place the floor, obstacles and destination first. Mark each approach, contact, release and reaction. At a handoff, draw the object once and anchor it to the correct wrist.</li>
+<li><strong>Move the camera with the action.</strong> Establish the distance, show the detail that changes the plan, then widen to reveal the consequence. Check the middle of every fast move for clipped props.</li>
+<li><strong>Light the story.</strong> Use silver for the ensemble, gold for the active choice, red for a setback and cyan for a cool accent. Reserve the brightest point for what matters now.</li>
+<li><strong>Build the soundtrack.</strong> Place the impact before arranging the music around it. Leave a small gap for a discovery. Change the instrumentation when a new character takes over.</li>
+<li><strong>Render and review.</strong> Check the board, play the draft muted and with sound, then render full quality. Inspect the exported frames around each cue, listen to the encoded audio and read the technical report.</li>
+<li><strong>Deliver the reviewed cut.</strong> Keep separate drafts and final exports. Verify any renamed MP4 against its original project, then package only the requested films.</li>
+</ol>
+<h3 id="output-and-verification">Output and verification</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Output</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>final.mp4</code></td>
+<td>1080 × 1920, 60 fps H.264, BT.709, stereo 48 kHz AAC at a target 256 kb/s.</td>
+</tr>
+<tr>
+<td><code>board.jpg</code> and <code>review-*.jpg</code></td>
+<td>Compare source poses with decoded frames before, at and after story beats.</td>
+</tr>
+<tr>
+<td><code>frames.jsonl.gz</code></td>
+<td>Per-frame camera, pose, joints and drawn text. The eleven archived films have <strong>22,260</strong> records.</td>
+</tr>
+<tr>
+<td><code>events.csv</code> and <code>review-frames.csv</code></td>
+<td>Find the sound call and the frame used for each review sample.</td>
+</tr>
+<tr>
+<td><code>mix.wav</code>, <code>music.wav</code>, <code>fx.wav</code> and <code>listen.wav</code></td>
+<td>Compare the mix, listening stems and decoded soundtrack. The stored pre-masters use lossless FLAC.</td>
+</tr>
+<tr>
+<td><code>technical.json</code></td>
+<td>Check duration, frame timing, duplicate candidates, loudness, peak level and file digest.</td>
+</tr>
+</tbody></table></div>
+<pre><code class="language-sh">cp ../relay-final/final.mp4 ../Pass-It-On.mp4
+python3 scripts/reel.py verify ../relay ../relay-review ../Pass-It-On.mp4
+python3 scripts/reel.py pack ../Reviewed-Reels.zip ../Pass-It-On.mp4
+</code></pre>
+<p>Use additional uniquely named MP4 paths to make a collection. A passing technical check still needs a visual and listening pass. A stalled character can hide behind moving rain, and a correctly timed impact can still sound too sharp.</p>
+<h2 id="production-guides">Production guides</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Guide</th>
+<th>What it answers</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="references/running.md">Running and handoff</a></td>
+<td>How do I set up the environment, make a draft and export a collection?</td>
+</tr>
+<tr>
+<td><a href="references/directing.md">Story and directing</a></td>
+<td>Where should a 35-second film turn, and how do I shorten it?</td>
+</tr>
+<tr>
+<td><a href="references/episodes.md">Episode index</a></td>
+<td>Which original project shows the movement or transition I need?</td>
+</tr>
+<tr>
+<td><a href="references/animation.md">Animation and art</a></td>
+<td>How do I pose a character, attach a prop, move the camera and style a caption?</td>
+</tr>
+<tr>
+<td><a href="references/audio.md">Music and sound</a></td>
+<td>How do I compose a motif, synchronize steps and mix a reveal?</td>
+</tr>
+<tr>
+<td><a href="references/frames.md">Frame records</a></td>
+<td>How do I inspect one frame, locate a handoff and fix a jump?</td>
+</tr>
+<tr>
+<td><a href="references/review.md">Review and fixes</a></td>
+<td>How do I catch wrong frame timing, missing ground, clipped type or aggressive audio?</td>
+</tr>
+</tbody></table></div>
+<p><strong>Fonts.</strong> The renderer uses Avenir Next and Helvetica Neue when installed. The included fallback fonts are <a href="assets/fonts/OFL-Poppins.txt">Poppins Bold</a> and <a href="assets/fonts/LICENSE_LIBERATION">Liberation Sans Bold</a>. Set <code>GLOW_FONTS=bundled</code> to test the fallback pairing. Recheck line breaks on a new machine.</p>
+<p><a href="https://www.instagram.com/shade.dailyy/">Instagram · @shade.dailyy</a> · <a href="#film-library">Back to the film library</a></p>
+</main></body></html>

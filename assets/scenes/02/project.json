@@ -1,0 +1,23 @@
+{
+  "title": "02 Light Travels",
+  "seconds": 30,
+  "seed": 2,
+  "classic": false,
+  "beats": [
+    1.17,
+    4.34,
+    6.44,
+    10.94,
+    15.44,
+    17.85,
+    21.56,
+    26.5
+  ],
+  "cues": [
+    {
+      "start": 26.21,
+      "end": 30,
+      "text": "Light travels."
+    }
+  ]
+}

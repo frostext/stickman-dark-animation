@@ -1,0 +1,56 @@
+{
+  "title": "05 The First Slice",
+  "seconds": 37,
+  "seed": 5,
+  "classic": false,
+  "beats": [
+    1.22,
+    5.11,
+    9.93,
+    12.14,
+    14.86,
+    16.77,
+    20.7,
+    23.51,
+    28.72,
+    32.73,
+    35.85
+  ],
+  "cues": [
+    {
+      "start": 0,
+      "end": 1.2,
+      "text": "CHEFS WANTED"
+    },
+    {
+      "start": 1.26,
+      "end": 4.13,
+      "text": "3 YEARS EXPERIENCE"
+    },
+    {
+      "start": 9.56,
+      "end": 11.3,
+      "text": "PIZZA"
+    },
+    {
+      "start": 22.64,
+      "end": 24.25,
+      "text": "THE FIRST SLICE"
+    },
+    {
+      "start": 24.4,
+      "end": 25.55,
+      "text": "CLOSED"
+    },
+    {
+      "start": 28.97,
+      "end": 31.09,
+      "text": "EXPERIENCE?"
+    },
+    {
+      "start": 31.81,
+      "end": 37,
+      "text": "START MONDAY."
+    }
+  ]
+}

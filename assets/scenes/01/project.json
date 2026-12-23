@@ -1,0 +1,24 @@
+{
+  "title": "01 Bring the Finish Line",
+  "seconds": 31,
+  "seed": 1,
+  "classic": false,
+  "beats": [
+    1.0,
+    4.21,
+    5.35,
+    10.31,
+    12.35,
+    18.39,
+    20.91,
+    24.87,
+    28.63
+  ],
+  "cues": [
+    {
+      "start": 27.73,
+      "end": 31,
+      "text": "We finish together."
+    }
+  ]
+}

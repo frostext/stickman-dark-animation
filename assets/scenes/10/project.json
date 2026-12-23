@@ -1,0 +1,53 @@
+{
+  "title": "10 Test Flight 04",
+  "seconds": 40,
+  "seed": 10,
+  "classic": false,
+  "beats": [
+    1.06,
+    4.07,
+    6.04,
+    9.52,
+    11.33,
+    15.12,
+    18.69,
+    21.9,
+    24.69,
+    27.8,
+    32.25,
+    35.91,
+    38.12
+  ],
+  "cues": [
+    {
+      "start": 0,
+      "end": 0.99,
+      "text": "TEST 01"
+    },
+    {
+      "start": 4.95,
+      "end": 5.91,
+      "text": "TEST 02"
+    },
+    {
+      "start": 10.17,
+      "end": 11.25,
+      "text": "TEST 03"
+    },
+    {
+      "start": 16.4,
+      "end": 20.15,
+      "text": "ONE MORE?"
+    },
+    {
+      "start": 20.21,
+      "end": 24.68,
+      "text": "TEST 04"
+    },
+    {
+      "start": 37.76,
+      "end": 40,
+      "text": "Built from every failure."
+    }
+  ]
+}

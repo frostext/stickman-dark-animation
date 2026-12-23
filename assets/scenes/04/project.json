@@ -1,0 +1,24 @@
+{
+  "title": "04 Every Hit Counted",
+  "seconds": 32,
+  "seed": 4,
+  "classic": false,
+  "beats": [
+    1.07,
+    5.26,
+    10.3,
+    13.81,
+    16.22,
+    19.26,
+    22.42,
+    24.52,
+    28.9
+  ],
+  "cues": [
+    {
+      "start": 28.23,
+      "end": 32,
+      "text": "Every hit counted."
+    }
+  ]
+}
