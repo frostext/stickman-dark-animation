@@ -10,8 +10,8 @@
       "sha256": "a63a8d3addedcc9c101027291c2aa13c23fe8655c96d9a9ea510971931547522"
     },
     "README.md": {
-      "bytes": 19201,
-      "sha256": "3069bac1c8a8ef2497cf797416a015a36d3f1ce9572c14a25e523ab2f7803f7e"
+      "bytes": 19992,
+      "sha256": "30a68aa28087ed2ccba894234428ab441b829b97253d235e724cac44bb28af7f"
     },
     "SKILL.md": {
       "bytes": 4306,
@@ -34,8 +34,8 @@
       "sha256": "1789fc81e52a38b098bec3f25398597218ae9f2dc635cd7549265cbf05ed8c19"
     },
     "assets/archive/02-Kindness-Grows.mp4": {
-      "bytes": 20008230,
-      "sha256": "4649b4eb7a9ea86e07b7155102df5929b0b99c49338ed31e22cc287a4b9f2444"
+      "bytes": 11490353,
+      "sha256": "150f87d10720aec1e8aa75e52319b288cd437e47a61841306adc49c4430bce88"
     },
     "assets/archive/03-Read-the-Sign.mp4": {
       "bytes": 8064814,
@@ -82,12 +82,12 @@
       "sha256": "54436a0dff53038eb1c36816df55602ce3cc6006bdcb06f74e8058cffe0c0dae"
     },
     "assets/archive/Stepping-Stones.mp4": {
-      "bytes": 21357872,
-      "sha256": "80d79cbaac56a8b286adf542afe1ecc0e3e4cbb286d4870cf8d89cbfc1270a48"
+      "bytes": 11415845,
+      "sha256": "76387ef8de0bb59a854388faee2a1e0408ad961fbf117d5eebdfa5a4f85b6732"
     },
     "assets/archive/Until-It-Drops.mp4": {
-      "bytes": 14465775,
-      "sha256": "f260c6bdf0992d6bb40d605220087ec2c483c3a384b924907288317eb70b68b9"
+      "bytes": 10753431,
+      "sha256": "e6899435963a5a3bdc45af4fdb8d3029c0db6660c886dcf6bd8d0a3df8f44796"
     },
     "assets/fonts/LICENSE_LIBERATION": {
       "bytes": 4414,
@@ -202,8 +202,8 @@
       "sha256": "89ad53c3dfe6d241f98443270980d03b5201195914b212de9b38e85be05f1ed1"
     },
     "assets/masters/01-Bring-the-Finish-Line.mp4": {
-      "bytes": 19323808,
-      "sha256": "d8812cb17715d6aacf941d8b709166adb7b475a3a24cc93445f9c38269006925"
+      "bytes": 11484003,
+      "sha256": "958f78340b835128c6bfdb8c75fe854638a0b1b734af570cacf41f997a610d3d"
     },
     "assets/masters/01-board.jpg": {
       "bytes": 79645,
@@ -214,8 +214,8 @@
       "sha256": "83269e5d5ac4fbea353d88cebb43a17675c67ba72cbdfe4cdf3477846d05fad8"
     },
     "assets/masters/02-Light-Travels.mp4": {
-      "bytes": 22659127,
-      "sha256": "08278df39a13b9f71c385ad70a8f99590670811d2eb9a9bea5fb6dba9c452931"
+      "bytes": 11492601,
+      "sha256": "07db9b02002164f8914b71ad9defff103b2b8864c70f5c2368669db37dafd94f"
     },
     "assets/masters/02-board.jpg": {
       "bytes": 130716,
@@ -226,8 +226,8 @@
       "sha256": "f55946b7ce41c609ba19c5197dafb36749c5f69795c6702e4301ea511ca0aaf0"
     },
     "assets/masters/03-Cut-the-Strings.mp4": {
-      "bytes": 14157734,
-      "sha256": "2fd6cb5a8cf2ea19b3c9e6d5c9ac0493516c93e5582960523c1d89cbeaa2ae45"
+      "bytes": 11123888,
+      "sha256": "b3754e3054efdeeab65a88b4c08cfd47f75a5a720ac0e2b5c16097fbee03467d"
     },
     "assets/masters/03-board.jpg": {
       "bytes": 76498,
@@ -238,8 +238,8 @@
       "sha256": "1c29b38ac6621039980fd6a259bf61c0e9074cf965b2006b69c5d0a4aeae0088"
     },
     "assets/masters/04-Every-Hit-Counted.mp4": {
-      "bytes": 21451085,
-      "sha256": "da268e255ba56720677d68f8d2dd489175fb9b061965399109745cbf348ef93c"
+      "bytes": 11466410,
+      "sha256": "4201bedf1ec4e958738ca26fa1b24927f9c7a9aa9cd14cb558d9827a934cceda"
     },
     "assets/masters/04-board.jpg": {
       "bytes": 107164,
@@ -250,8 +250,8 @@
       "sha256": "b3bba80853d03bb78270ba19dfdaebf53797bcb05cbeed7f1bde663a4797a0d0"
     },
     "assets/masters/05-The-First-Slice.mp4": {
-      "bytes": 22731399,
-      "sha256": "c9208849aa88f875378be117f917b253212edeab237c09458873f2145fa55992"
+      "bytes": 11446349,
+      "sha256": "73a2b3ac958776aaadbaa34828a46e56e01fa1b3c592e3559a26bf1f60c6d605"
     },
     "assets/masters/05-board.jpg": {
       "bytes": 100920,
@@ -262,8 +262,8 @@
       "sha256": "527a20cdc85b24e5384218e747f8b0b9e0a7e4bc963175e1f9bebd4e98799f09"
     },
     "assets/masters/06-One-More-Audition.mp4": {
-      "bytes": 29747054,
-      "sha256": "942a83a66798a78aae18185b404ea25c96ab1d38961f9a6de32b38cc51c83b09"
+      "bytes": 11478950,
+      "sha256": "c26302ae7dfa04d104c457c31156cf65abee7f9b6d2cd83baff31d713b9c8dc9"
     },
     "assets/masters/06-board.jpg": {
       "bytes": 125475,
@@ -274,8 +274,8 @@
       "sha256": "0eb0434632f3ddf7b201a6eed36b30ab492f757c4c2e8bf17c4ddca02a89c849"
     },
     "assets/masters/07-Let-Go.mp4": {
-      "bytes": 40247449,
-      "sha256": "4758550eb8fb2ee8f028f1f4ca0d9cceb926ba60f49c5f00e4aeb194b4e2e8f7"
+      "bytes": 11464507,
+      "sha256": "470855861be33b72362c0090666eea0e213c0ad9312ad9a9b0a879d143c2805f"
     },
     "assets/masters/07-board.jpg": {
       "bytes": 160108,
@@ -286,8 +286,8 @@
       "sha256": "bf033cd5b72e79bd680e620d17c6d937f345a62bddb21b83a63d8a8bea0e660e"
     },
     "assets/masters/08-Night-Shift.mp4": {
-      "bytes": 46468946,
-      "sha256": "619c2c6a68b1265a816009ec70863bacff3e4dd3f304217ee4f5304c09887b4d"
+      "bytes": 11447897,
+      "sha256": "aa2d8585c871d09eecd23d666eb5823db808749aff88c9ccfdfd5bfc7d4b827c"
     },
     "assets/masters/08-board.jpg": {
       "bytes": 113851,
@@ -298,8 +298,8 @@
       "sha256": "a512aafea3606d2221f6f13f64ccb8024ef1eee87dec76c89562f8a531f8a4d5"
     },
     "assets/masters/09-The-Cracked-Pot.mp4": {
-      "bytes": 18277256,
-      "sha256": "b6bcc35f381378aaca67f635e2c2c7a60ef9bf8efd55d2d3c017b681c4bfa325"
+      "bytes": 11409822,
+      "sha256": "39d4e710b29ef7b8ecc3248a89635dd11b1a99c847b8609224fc4a48533e94b8"
     },
     "assets/masters/09-board.jpg": {
       "bytes": 80335,
@@ -310,8 +310,8 @@
       "sha256": "98e7ad7e1c5f107051eaf79a7f0e52c4fbb8b15502efbeb5db50011d4c8ff2db"
     },
     "assets/masters/10-Test-Flight-04.mp4": {
-      "bytes": 20287058,
-      "sha256": "9135f1a4c462487c4e82b4883e68cfd344fdf33a79ae8883c5a4d7943af7eaf6"
+      "bytes": 11399507,
+      "sha256": "75d5480a6c3d633ca5171a0442825e4fc46b2cef276cac8350b88f251dec9178"
     },
     "assets/masters/10-board.jpg": {
       "bytes": 102458,
@@ -322,8 +322,8 @@
       "sha256": "25d75180016e50a233c09bfa10dd5ea766434922341d86162396fa1d62793151"
     },
     "assets/masters/Room-for-One-More.mp4": {
-      "bytes": 37459690,
-      "sha256": "4bd42e9e59902d5cbe2b39d6e84b682cd8dea3444ad801a0007a82b1275e63de"
+      "bytes": 11429472,
+      "sha256": "a3d910d48d01041635e66cdeb391c00f7c6995c10da18fb1827a7e35bdfce0fe"
     },
     "assets/scenes/00/project.json": {
       "bytes": 900,
@@ -629,6 +629,154 @@
       "bytes": 27141,
       "sha256": "3819cfc8e8864a0522ffa43b8098a5fa205afa69fbdd10c8ed48239f6baafc58"
     },
+    "originals/01-Bring-the-Finish-Line.mp4/00.part": {
+      "bytes": 11900000,
+      "sha256": "7ddf6abcb07e55570d6239db1c7f915e153959ceafa7b8135ea822ce81e0e9eb"
+    },
+    "originals/01-Bring-the-Finish-Line.mp4/01.part": {
+      "bytes": 7423808,
+      "sha256": "c8fd577da5721078457b95cc68ff2fb67a33c7ba3bab4cdedcb3f0626af048fd"
+    },
+    "originals/02-Kindness-Grows.mp4/00.part": {
+      "bytes": 11900000,
+      "sha256": "243140cdc93a7aa4bf391da8629b26fd2b3ea6309075b7b5e1ff2ce9e3774c0d"
+    },
+    "originals/02-Kindness-Grows.mp4/01.part": {
+      "bytes": 8108230,
+      "sha256": "e302ee4efcea4f14daa8e36644db5166955566abcb8abe5e7bff973be55894a0"
+    },
+    "originals/02-Light-Travels.mp4/00.part": {
+      "bytes": 11900000,
+      "sha256": "1cb5fed3a8c55577986a8c7e1281bc78c327d286320e2532c0c20c75cea3f38e"
+    },
+    "originals/02-Light-Travels.mp4/01.part": {
+      "bytes": 10759127,
+      "sha256": "166df475d207e3eed1610ad9b27a52d2a0fae9826407817685040d38ceef07ed"
+    },
+    "originals/03-Cut-the-Strings.mp4/00.part": {
+      "bytes": 11900000,
+      "sha256": "830a53a6d2948ec184b8b40bf0143e51e51cf2c195f8e3587a12c544a3b404ff"
+    },
+    "originals/03-Cut-the-Strings.mp4/01.part": {
+      "bytes": 2257734,
+      "sha256": "5d08320e64ed98fa972e998b649dae21c7285ae8cd1676f05dca9ea63809563d"
+    },
+    "originals/04-Every-Hit-Counted.mp4/00.part": {
+      "bytes": 11900000,
+      "sha256": "f2883e39e94830d0e49c94b46487c543c01f15dc40ba60aa3362630ee773f713"
+    },
+    "originals/04-Every-Hit-Counted.mp4/01.part": {
+      "bytes": 9551085,
+      "sha256": "c8d3f61883a13a47995469517265ff892c5e747f03a6bc95a47d8dbdebc33e40"
+    },
+    "originals/05-The-First-Slice.mp4/00.part": {
+      "bytes": 11900000,
+      "sha256": "c5b6894d163e74043cd2b0d630c88064b0f77e39236d1f0d6f1e14d3b2b493a0"
+    },
+    "originals/05-The-First-Slice.mp4/01.part": {
+      "bytes": 10831399,
+      "sha256": "bf53d23e5b14f6b274b5acf66910cb53c0489c87855f3f806a96a8f60823b44d"
+    },
+    "originals/06-One-More-Audition.mp4/00.part": {
+      "bytes": 11900000,
+      "sha256": "97ff37aee489781b69b4dfcdc6aa38b0a7a76166959b5b50374c625e1919a662"
+    },
+    "originals/06-One-More-Audition.mp4/01.part": {
+      "bytes": 11900000,
+      "sha256": "ea593dd7fe459a515a3eda0087afd0fa1a4ec297d0f351909936a71af24fff93"
+    },
+    "originals/06-One-More-Audition.mp4/02.part": {
+      "bytes": 5947054,
+      "sha256": "a81799319192b0952001eacde7475acff7313933a177dfb11e7c518b1af4898f"
+    },
+    "originals/07-Let-Go.mp4/00.part": {
+      "bytes": 11900000,
+      "sha256": "284f33c3d8d4acd85f835929ae2d06a4d61fcb1b8e9cbb45b796e534c1e7e0ce"
+    },
+    "originals/07-Let-Go.mp4/01.part": {
+      "bytes": 11900000,
+      "sha256": "47d3cd28d2b3088235e6433352bebed2482aef1fb9948837dd663f7f371e511d"
+    },
+    "originals/07-Let-Go.mp4/02.part": {
+      "bytes": 11900000,
+      "sha256": "1dd2f150905582b2a791bcdf43e0915c06fa2e4b67a14652ff432a77653edacc"
+    },
+    "originals/07-Let-Go.mp4/03.part": {
+      "bytes": 4547449,
+      "sha256": "e550341e938b79e94a0232515b7ab56d76562136bb1c4727f62ad6828c87d652"
+    },
+    "originals/08-Night-Shift.mp4/00.part": {
+      "bytes": 11900000,
+      "sha256": "bce6b47738a653602125911171b3ace04d342f6ce8be7a8e8c4ae1c38dde2c5c"
+    },
+    "originals/08-Night-Shift.mp4/01.part": {
+      "bytes": 11900000,
+      "sha256": "fd9a34f93f242d3b65169d1d3d238737424837b93260fbb7320b9666a22e1176"
+    },
+    "originals/08-Night-Shift.mp4/02.part": {
+      "bytes": 11900000,
+      "sha256": "b0da4d776f285a1b94aedf5a3a7dae37b47d34c24c53a87a5723f481a11a0f33"
+    },
+    "originals/08-Night-Shift.mp4/03.part": {
+      "bytes": 10768946,
+      "sha256": "fdcf9bb4a798c1efad3a83accf4c9981682f1dc5865a35069fd9b7e1116eb25a"
+    },
+    "originals/09-The-Cracked-Pot.mp4/00.part": {
+      "bytes": 11900000,
+      "sha256": "4b3112336439b8eacff503a26ccc42182390d20f52643051c4b9965aa529a19e"
+    },
+    "originals/09-The-Cracked-Pot.mp4/01.part": {
+      "bytes": 6377256,
+      "sha256": "5bf8f097a7ab85799c3052e6d760603b791cc6d2a6986b8f0d79e6d072025712"
+    },
+    "originals/10-Test-Flight-04.mp4/00.part": {
+      "bytes": 11900000,
+      "sha256": "aa049aed88387f3408842a9531a0b2611c0d36b77279d12ee28c8c574b4fc221"
+    },
+    "originals/10-Test-Flight-04.mp4/01.part": {
+      "bytes": 8387058,
+      "sha256": "7a653cf307a22ad25839192277f06957063a7a365aead608d31f4b3abbbdc4db"
+    },
+    "originals/README.md.txt": {
+      "bytes": 19201,
+      "sha256": "3069bac1c8a8ef2497cf797416a015a36d3f1ce9572c14a25e523ab2f7803f7e"
+    },
+    "originals/Room-for-One-More.mp4/00.part": {
+      "bytes": 11900000,
+      "sha256": "fc23b8a67f25eb8bc9f5e88b36dc0d5e4fb08ef34254a83d065b42942985257e"
+    },
+    "originals/Room-for-One-More.mp4/01.part": {
+      "bytes": 11900000,
+      "sha256": "5d517233cbd9806ad01246e58f88a915892978ca51d7ead4c56e85b6507ca3e2"
+    },
+    "originals/Room-for-One-More.mp4/02.part": {
+      "bytes": 11900000,
+      "sha256": "cac2e55cc851b6217f64e133a43ee13ea47b5ff62bdeb546d7c651cde6ac79b4"
+    },
+    "originals/Room-for-One-More.mp4/03.part": {
+      "bytes": 1759690,
+      "sha256": "42634437633145b20223afcfdbc1fb41b51388be12402bcf6741094b5b813941"
+    },
+    "originals/Stepping-Stones.mp4/00.part": {
+      "bytes": 11900000,
+      "sha256": "d3452bf12f68d3ca2024025054ca7fd1b19d6a5a50bfa90856782cd8b09b1721"
+    },
+    "originals/Stepping-Stones.mp4/01.part": {
+      "bytes": 9457872,
+      "sha256": "b7ea8dde477aad03c3b0fb58365ac7b083a40942eefde3704b637945651e72da"
+    },
+    "originals/Until-It-Drops.mp4/00.part": {
+      "bytes": 11900000,
+      "sha256": "dd23d99e59b5acd7db7e68d8596284df2cd326d572b4ce341bde4e7d086df1a0"
+    },
+    "originals/Until-It-Drops.mp4/01.part": {
+      "bytes": 2565775,
+      "sha256": "1d0ed8781b7b1d6b44848a2e4d10b3354b64a4a761108d9c4f03144e2697adf8"
+    },
+    "originals/inventory.json": {
+      "bytes": 26329,
+      "sha256": "57131c96f67721358a013fc28c20a3211274de91a35ac21e08d72312c335af11"
+    },
     "package.json": {
       "bytes": 133,
       "sha256": "fa892f2d61f47713624670b9ca4f933601a0ba63ce8a9a205d4d5c0410ae0ea9"
@@ -712,6 +860,10 @@
     "scripts/reel.py": {
       "bytes": 10524,
       "sha256": "e86590c29a5df7ca27709cb4de5aa9e9ee8f65dc324eb5c54512a501dfd01b6c"
+    },
+    "scripts/restore_originals.py": {
+      "bytes": 2183,
+      "sha256": "44c493181f7ac80dde5576072e2d382e0ceafffd41b4f254304cb93f0721c96e"
     },
     "scripts/stage.cjs": {
       "bytes": 1461,

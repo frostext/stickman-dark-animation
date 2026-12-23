@@ -19,6 +19,18 @@ This repository contains **28 videos** spanning 11 minutes and 27 seconds, **11 
 
 ## Quick start
 
+### Get the original masters
+
+All 28 films play directly from the downloaded gallery. For 14 larger films, the gallery uses smaller viewing copies with the same dimensions, frame count and sound. The [original MP4 data](originals/) is stored in numbered parts.
+
+To edit or publish from the original files, run this once from the repository root with Python 3.12. No additional packages are needed.
+
+```sh
+python3 scripts/restore_originals.py
+```
+
+The [restore script](scripts/restore_originals.py) creates a separate `glow-reels-originals` folder beside this repository, rebuilds the 14 MP4s and checks every file against the [original checksums](originals/inventory.json). Open that folder’s `gallery.html` to watch the masters. You can pass a different new folder as the last argument.
+
 Use a local copy of this folder. Keep `README.md`, `SKILL.md`, `assets/`, `docs/` and `scripts/` together. The README links to files in the repository. To watch without installing anything, open the downloaded `gallery.html` or an MP4 directly.
 
 For rendering, install **Python 3.12**, **Node.js with npm**, and **FFmpeg with ffprobe, libx264 and AAC**. Run these commands from the folder containing `SKILL.md`. Use trusted scene and score files because the renderer executes them.
